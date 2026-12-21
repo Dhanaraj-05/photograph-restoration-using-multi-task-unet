@@ -8,5 +8,3 @@ dataset/original/train/*
 dataset/original/validation/*
 !dataset/original/validation/.gitkeep
 dataset/samples/
-model/*.keras
-model/*.h5
