@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+dataset/patches/
+dataset/original/train/*
+!dataset/original/train/.gitkeep
+dataset/original/validation/*
+!dataset/original/validation/.gitkeep
+dataset/samples/
+model/*.keras
+model/*.h5

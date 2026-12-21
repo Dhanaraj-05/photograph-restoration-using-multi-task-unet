@@ -1,0 +1,11 @@
+# Tested combination (Python 3.10). Streamlit 1.31.1 is the newest version that
+# accepts protobuf 3.20, which TensorFlow 2.10 needs.
+tensorflow==2.10.0
+streamlit==1.31.1
+protobuf==3.20.3
+numpy<2
+pyarrow<17
+pillow
+pandas
+matplotlib
+opencv-python-headless==4.8.1.78
